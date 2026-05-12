@@ -1,0 +1,12 @@
+streamlit
+scikit-learn
+pandas
+numpy
+matplotlib
+seaborn
+beautifulsoup4
+fuzzywuzzy
+python-Levenshtein
+distance
+nltk
+xgboost
